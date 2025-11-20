@@ -1,7 +1,7 @@
 YOLOv8 Object Detection (Google Colab)
 This repository provides a Google Colab-based implementation for training, validating, and deploying a YOLOv8 object detection model on custom datasets. The workflow automates dataset loading, training, evaluation, and inference, enabling rapid adaptation for new object detection tasks.
 
-Features
+##Features
 Custom dataset support and annotation formatting
 
 Full training pipeline with hyperparameter flexibility
@@ -12,7 +12,7 @@ Inference pipeline for test images, with output visualizations
 
 Example code for exporting trained weights and results to Google Drive
 
-Getting Started
+##Getting Started
 Prerequisites
 Python 3.x
 
@@ -23,14 +23,14 @@ GPU (Colab T4 or better)
 Required libraries: Ultralytics YOLOv8, PyTorch, OpenCV
 (see notebook’s install cells for details)
 
-Dataset Preparation
+##Dataset Preparation
 Prepare your dataset in YOLO or COCO annotation format.
 
 Upload your dataset to Google Drive for persistent access.
 
 Adjust dataset paths in the notebook as needed.
 
-Usage
+##Usage
 Open Yolov8_objectdetection.ipynb in Google Colab.
 
 Run cells in order to:
@@ -49,12 +49,12 @@ Run object detection inference on images or folders
 
 Save/export model weights and prediction results to Drive
 
-Results
+##Results
 Training charts (loss, mAP, etc.) are displayed and saved.
 
 Trained model weights and prediction outputs are stored to your Google Drive.
 
-Notes
+##Notes
 The notebook is optimized for Google Colab GPU resources, but can be adapted for local use.
 
 Modify hyperparameters and paths for best results on your custom data.
